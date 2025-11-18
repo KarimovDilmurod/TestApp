@@ -22,7 +22,11 @@ const HomeStack = createStackNavigator<TStackParams>();
 
 const HomeStackNavigator = () => {
   return (
-    <HomeStack.Navigator screenOptions={{headerShown: false}}>
+    <HomeStack.Navigator
+      screenOptions={{
+        headerShown: false,
+        cardStyle: {backgroundColor: '#000000'},
+      }}>
       <HomeStack.Screen name="HomeScreen" component={HomeScreen} />
       <HomeStack.Screen
         name="NotificationsScreen"
