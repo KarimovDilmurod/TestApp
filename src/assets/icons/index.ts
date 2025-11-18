@@ -1,0 +1,15 @@
+export {default as HomeIcon} from './HomeIcon';
+export {default as PaymentsIcon} from './PaymentsIcon';
+export {default as HistoryIcon} from './HistoryIcon';
+export {default as AnalyticsIcon} from './AnalyticsIcon';
+export {default as ChatsIcon} from './ChatsIcon';
+export {default as UserIcon} from './UserIcon';
+export {default as NextIcon} from './NextIcon';
+export {default as ScanIcon} from './ScanIcon';
+export {default as SharpIcon} from './SharpIcon';
+export {default as TransIcon} from './TransIcon';
+export {default as BonIcon} from './BonIcon';
+export {default as AcsIcon} from './AcsIcon';
+export {default as AddIcon} from './AddIcon';
+export {default as CheckIcon} from './CheckIcon';
+export {default as NotificationIcon} from './NotificationIcon';
